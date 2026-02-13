@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">车机网络电台</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="previous">上一个</string>
+    <string name="next">下一个</string>
+    <string name="playlist">播放列表</string>
+    <string name="audio_text">音频文字</string>
+    <string name="voice_control">语音控制</string>
+    <string name="loading">加载中...</string>
+    <string name="error_network">网络错误</string>
+    <string name="error_loading">加载失败</string>
+    <string name="category_news">新闻播客</string>
+    <string name="category_audio_book">有声阅读</string>
+    <string name="category_sports">体育赛事</string>
+</resources>
